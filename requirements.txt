@@ -1,0 +1,6 @@
+argostranslate==1.9.6
+mss==10.0.0
+numpy==2.2.4
+opencv-python-headless==4.11.0.86
+pillow==11.1.0
+pytesseract==0.3.13

@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+build/
+dist/
+installer/
+Tesseract-OCR/
+VC_redist*.exe
+*.log
